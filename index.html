@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abhishek Urdhwareshe | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <h1 class="logo">Abhishek Urdhwareshe</h1>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          ☰
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-content">
+          <div class="hero-text reveal">
+            <p class="eyebrow">AI Trainee</p>
+            <h2>Building practical AI solutions with curiosity and consistency.</h2>
+            <p>
+              I am Abhishek Urdhwareshe, an AI trainee focused on learning,
+              experimenting, and creating impactful projects.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn">View Projects</a>
+              <a href="#gallery" class="btn btn-outline">See Gallery</a>
+            </div>
+          </div>
+          <div class="hero-image reveal tilt-card">
+            <img
+              src="7c174842-104d-4fb5-91eb-0f1ff8a63200.JPG"
+              alt="Abhishek profile photo in snowy mountains"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section container reveal">
+        <h3>About Me</h3>
+        <p>
+          I am currently training in Artificial Intelligence and strengthening
+          my skills in machine learning fundamentals, data handling, and model
+          experimentation. I enjoy turning ideas into practical prototypes.
+        </p>
+      </section>
+
+      <section id="skills" class="section container reveal">
+        <h3>Skills</h3>
+        <div class="skills-grid">
+          <span>Python</span>
+          <span>Machine Learning Basics</span>
+          <span>Data Analysis</span>
+          <span>HTML/CSS/JavaScript</span>
+          <span>Problem Solving</span>
+          <span>Prompt Engineering</span>
+        </div>
+      </section>
+
+      <section id="projects" class="section container reveal">
+        <h3>Projects</h3>
+        <div class="projects-grid">
+          <article class="card tilt-card">
+            <h4>Student Performance Predictor</h4>
+            <p>
+              A basic machine learning model to estimate student outcomes based
+              on input factors and visualize insights.
+            </p>
+          </article>
+          <article class="card tilt-card">
+            <h4>AI Chatbot Prototype</h4>
+            <p>
+              A simple chatbot demo designed to answer domain-specific
+              questions with guided responses.
+            </p>
+          </article>
+          <article class="card tilt-card">
+            <h4>Image Classifier Practice</h4>
+            <p>
+              Built a beginner-level image classification workflow to
+              understand data preprocessing and model evaluation.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="gallery" class="section container reveal">
+        <h3>Photo Gallery</h3>
+        <p>A quick visual glimpse of my learning and project environment.</p>
+        <div class="photo-grid">
+          <figure class="photo-card tilt-card">
+            <img
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80"
+              alt="AI themed circuit board close up"
+            />
+            <figcaption>Exploring AI concepts and hardware trends.</figcaption>
+          </figure>
+          <figure class="photo-card tilt-card">
+            <img
+              src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=900&q=80"
+              alt="Developer coding on a laptop"
+            />
+            <figcaption>Daily coding practice and experimentation.</figcaption>
+          </figure>
+          <figure class="photo-card tilt-card">
+            <img
+              src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?auto=format&fit=crop&w=900&q=80"
+              alt="Visualization on a data screen"
+            />
+            <figcaption>Turning raw data into useful insights.</figcaption>
+          </figure>
+          <figure class="photo-card tilt-card">
+            <img
+              src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=900&q=80"
+              alt="Laptop in a modern setup"
+            />
+            <figcaption>Designing and testing practical prototypes.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="contact" class="section container reveal">
+        <h3>Contact</h3>
+        <p>
+          Interested in collaboration or opportunities? Let us connect.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-outline" href="mailto:abhishek@example.com"
+            >Email Me</a
+          >
+          <a
+            class="btn"
+            href="https://www.linkedin.com/in/abhishek-urdhwareshe/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn Profile</a
+          >
+          <a
+            class="btn btn-outline"
+            href="https://www.facebook.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Facebook</a
+          >
+          <a
+            class="btn btn-outline"
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> Abhishek Urdhwareshe. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
